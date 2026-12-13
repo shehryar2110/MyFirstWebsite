@@ -1,0 +1,170 @@
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #F4F6F9;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #202B38;
+}
+
+/* Header */
+header {
+    background-color: #1B2B43;
+}
+
+.header-container {
+    max-width: 1400px;
+    margin: auto;
+    padding: 8px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header-container a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 15px;
+    display: block;
+}
+
+.header-container > a {
+    font-family: Georgia, serif;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+}
+
+nav a:hover {
+    color: #F5A33B;
+}
+
+/* Main Content */
+main {
+    max-width: 1400px;
+    margin: auto;
+    padding: 0px 30px;
+}
+
+/* About Section */
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 45px 0px;
+    border-bottom: 1px solid #D5DCE5;
+}
+
+.hero-text {
+    width: 60%;
+}
+
+h1 {
+    font-size: 45px;
+    margin-bottom: 10px;
+}
+
+#tagline {
+    color: #526780;
+    font-size: 21px;
+    line-height: 1.5;
+    margin-bottom: 15px;
+}
+
+#description {
+    font-size: 18px;
+    line-height: 1.5;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 17px;
+    margin-bottom: 12px;
+}
+
+/* Profile Image */
+#pfp {
+    width: 32%;
+    height: 400px;
+    border: 7px solid #F5A33B;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+/* Projects Section */
+#projects {
+    padding: 30px 0px;
+    border-bottom: 1px solid #D5DCE5;
+}
+
+#projects ul {
+    list-style: none;
+}
+
+h2 {
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.project-item {
+    border-left: 5px solid #F5A33B;
+    padding: 8px 20px;
+    margin-bottom: 10px;
+}
+
+h3 {
+    font-size: 21px;
+    margin-bottom: 5px;
+}
+
+.project-item p {
+    color: #526780;
+    font-size: 17px;
+}
+
+/* Contact Section */
+#contact {
+    padding: 25px 0px;
+}
+
+#contact p {
+    font-size: 17px;
+    margin-bottom: 10px;
+}
+
+#contact a {
+    color: #B96B13;
+}
+
+/* Footer */
+footer {
+    background-color: #1B2B43;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+footer a {
+    color: #F5A33B;
+    text-decoration: none;
+    font-size: 17px;
+    font-weight: bold;
+    margin: 0px 12px;
+}
+
+footer a:hover {
+    color: white;
+}
+
+.copyright {
+    margin-top: 15px;
+    color: #D5DCE5;
+}
